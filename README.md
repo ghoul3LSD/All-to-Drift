@@ -14,15 +14,4 @@ Create a folder named scripts in the GTA V game folder if it does not already ex
 Place LemonUI.SHVDN3.dll in the scripts folder.
 Place AtD.dll in the scripts folder.
 Launch Story Mode. AtD will create scripts/AllToDrift/ for its data on first run.
-Your folder should look like this:
-
-text
-
-Grand Theft Auto V/
-├── ScriptHookV.dll
-├── ScriptHookVDotNet.asi
-└── scripts/
-    ├── AtD.dll
-    ├── LemonUI.SHVDN3.dll
-    └── AllToDrift/       (created by AtD)
 Use versions of ScriptHookV, ScriptHookVDotNet, and LemonUI that are compatible with your GTA V version. If AtD does not load, check the ScriptHookVDotNet log and make sure both DLLs are in the scripts folder.
